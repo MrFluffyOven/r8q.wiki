@@ -65,7 +65,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 |**Release Day**|1st|
 |**Download**|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bgN-Unofficial.img.xz)|
 |**Vanilla Download**|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bvN-Unofficial.img.xz)|
-|**MFO Test?**|yes|
+|**MFO Test?**|Yes|
 
 
 **Aug 2023**
