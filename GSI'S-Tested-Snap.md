@@ -49,23 +49,23 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 
 **Sep 2023**
 
-|**GSI NAME**|
-|:-:|
-|**Bluetooth**|
-|**Fingerprint**|
-|**Gapps**|
-|**TrebleMenu**|
-|**SELinux**|
-|**Speakerphone**|
-|**Security**|
-|**BlackTheme**|
-|**AOD**|
-|**Maintainer**|
-|**Android**|
-|**Release Day**|
-|**Download**|
-|**Vanilla Download**|
-|**MFO Test?**|
+|**GSI NAME**|SparkOS|
+|:-:|:-:|
+|**Bluetooth**||
+|**Fingerprint**||
+|**Gapps**||
+|**TrebleMenu**||
+|**SELinux**||
+|**Speakerphone**||
+|**Security**|Aug 2023|
+|**BlackTheme**||
+|**AOD**||
+|**Maintainer**|Nazim|
+|**Android**|13.1|
+|**Release Day**|1st|
+|**Download**|[Link]()|
+|**Vanilla Download**|[Link]()|
+|**MFO Test?**|yes|
 
 
 **Aug 2023**
