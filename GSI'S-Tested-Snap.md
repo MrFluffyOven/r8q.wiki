@@ -54,7 +54,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 |**Bluetooth**||
 |**Fingerprint**||
 |**Gapps**||
-|**TrebleMenu**||
+|**TrebleMenu**|Available|
 |**SELinux**||
 |**Speakerphone**||
 |**Security**|Aug 2023|
