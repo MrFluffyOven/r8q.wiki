@@ -72,7 +72,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 
 |**GSI NAME**|ArrowOS|Project Blaze|YAAP(*)|EvolutionOS|PixelOS|Pixel Experience +(*)|crDroid|LineageOS TD(*)|LineageOS Light|DerpFest(*)|ProjectElixir(*)|YAAP|A13|LeOS 19.1|A12|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**||X|-|Working|Working|-|Working|Working|X|Working|Working|Working|X|-|X|
+|**Bluetooth**|Working|X|-|Working|Working|-|Working|Working|X|Working|Working|Working|X|-|X|
 |**Fingerprint**|Working|X|-|Working|X|-|Working|Working|X|Working|Working|Working|X|-|X|
 |**Gapps**|Working|X|-|Working|Working|-|Working|Working|Cert Error|Working|Working|Working|X|X|X|
 |**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
