@@ -49,23 +49,23 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 
 **Sep 2023**
 
-|**GSI NAME**|SparkOS|
-|:-:|:-:|
-|**Bluetooth**||
-|**Fingerprint**||
-|**Gapps**||
-|**TrebleMenu**|Available|
-|**SELinux**||
-|**Speakerphone**||
-|**Security**|Aug 2023|
-|**BlackTheme**||
-|**AOD**||
-|**Maintainer**|Nazim|
-|**Android**|13.1|
-|**Release Day**|1st|
-|**Download**|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bgN-Unofficial.img.xz)|
-|**Vanilla Download**|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bvN-Unofficial.img.xz)|
-|**MFO Test?**|Yes|
+|**GSI NAME**|YAAP|SparkOS|
+|:-:|:-:|:-:|
+|**Bluetooth**|||
+|**Fingerprint**|||
+|**Gapps**|||
+|**TrebleMenu**|Available|Available|
+|**SELinux**|||
+|**Speakerphone**|||
+|**Security**|Aug 2023|Aug 2023|
+|**BlackTheme**|||
+|**AOD**|||
+|**Maintainer**|Ahnet|Nazim|
+|**Android**|13.1|13.1|
+|**Release Day**|1st|1st|
+|**Download**|[Link]()|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bgN-Unofficial.img.xz)|
+|**Vanilla Download**|[Link]()|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bvN-Unofficial.img.xz)|
+|**MFO Test?**|Yes|Yes|
 
 
 **Aug 2023**
