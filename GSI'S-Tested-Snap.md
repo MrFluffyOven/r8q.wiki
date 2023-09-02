@@ -55,7 +55,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 |**Fingerprint**||Working|
 |**Gapps**||Working|
 |**TrebleMenu**|Available|Available|
-|**SELinux**|||
+|**SELinux**||X|
 |**Speakerphone**||Working|
 |**Security**|Aug 2023|Aug 2023|
 |**BlackTheme**||Yes|
