@@ -52,14 +52,14 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 |**GSI NAME**|YAAP|SparkOS|
 |:-:|:-:|:-:|
 |**Bluetooth**||Working|
-|**Fingerprint**||Working|
-|**Gapps**||Working|
+|**Fingerprint**|Working|Working|
+|**Gapps**|Working|Working|
 |**TrebleMenu**|Available|Available|
-|**SELinux**||X|
-|**Speakerphone**||Working|
+|**SELinux**|X|X|
+|**Speakerphone**|Working|Working|
 |**Security**|Aug 2023|Aug 2023|
-|**BlackTheme**||Yes|
-|**AOD**||Yes|
+|**BlackTheme**|Yes|Yes|
+|**AOD**|Yes|Yes|
 |**Maintainer**|Ahnet|Nazim|
 |**Android**|13.1|13.1|
 |**Release Day**|1st|1st|
