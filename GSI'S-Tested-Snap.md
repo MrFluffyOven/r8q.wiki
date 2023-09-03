@@ -50,7 +50,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 **Sep 2023**
 
 |**GSI NAME**|A13|YAAP|SparkOS|
-|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|
 |**Bluetooth**|X||Working|
 |**Fingerprint**|X|Working|Working|
 |**Gapps**|X|Working|Working|
@@ -63,8 +63,8 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 |**Maintainer**|Google|Ahnet|Nazim|
 |**Android**|13.1|13.1|13.1|
 |**Release Day**|1st|1st|
-|**Download**|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230901/YAAP-UNOFFICIAL-20230901-arm64-bgN.img.xz)|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bgN-Unofficial.img.xz)|
-|**Vanilla Download**|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230901/YAAP-UNOFFICIAL-20230901-arm64-bvN.img.xz)|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bvN-Unofficial.img.xz)|
+|**Download**|X|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230901/YAAP-UNOFFICIAL-20230901-arm64-bgN.img.xz)|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bgN-Unofficial.img.xz)|
+|**Vanilla Download**|[Link]()|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230901/YAAP-UNOFFICIAL-20230901-arm64-bvN.img.xz)|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bvN-Unofficial.img.xz)|
 |**MFO Test?**|Yes|Yes|
 
 
