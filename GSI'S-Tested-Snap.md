@@ -51,7 +51,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 
 |**GSI NAME**|YAAP|SparkOS|
 |:-:|:-:|:-:|
-|**Bluetooth**|||
+|**Bluetooth**||Working|
 |**Fingerprint**||Working|
 |**Gapps**||Working|
 |**TrebleMenu**|Available|Available|
