@@ -78,7 +78,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 |**TrebleMenu**|Available|Available||Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
 |**SELinux**|X|X|Enforcing|-|Enforcing|X|X|X|X|X|Enforcing|Enforcing|X|X|X|X|
 |**Speakerphone**|Working|Working|Working|-|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|-|Working|
-|**Security**|Aug 2023|Aug 2023||Aug 2023|July 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
+|**Security**|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
 |**PureBlack Theme**|Yes|X|Yes|-|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|X|-|X|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|
 |**AOD**|Yes|X|Yes|-|Yes|Yes|Yes|Yes|X|X|Yes|Yes|Yes|-|-|-|
