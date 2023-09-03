@@ -57,7 +57,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 |**TrebleMenu**|X|Available|Available|
 |**SELinux**|X|X|X|
 |**Speakerphone**|Working|Working|Working|
-|**Security**|July 2023|Aug 2023|Aug 2023|
+|**Security**|Aug 2023|Aug 2023|Aug 2023|
 |**BlackTheme**|X|Yes|Yes|
 |**AOD**|X|Yes|Yes|
 |**Maintainer**|Google|Ahnet|Nazim|
