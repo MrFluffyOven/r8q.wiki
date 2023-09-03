@@ -75,7 +75,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 |**Bluetooth**|Working|Working|-|-|Working|Working||Working|Working|X|Working|Working|Working|X|-|X|
 |**Fingerprint**|Working|Working|Working|-|Working|X|Working|Working|Working|X|Working|Working|Working|X|-|X|
 |**Gapps**|Working|X|Working|-|Working|Working|Working|Working|Working|Cert Error|Working|Working|Working|X|X|X|
-|**TrebleMenu**|Available|Available||Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
+|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
 |**SELinux**|X|X|Enforcing|-|Enforcing|X|X|X|X|X|Enforcing|Enforcing|X|X|X|X|
 |**Speakerphone**|Working|Working|Working|-|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|-|Working|
 |**Security**|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
