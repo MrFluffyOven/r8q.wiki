@@ -51,7 +51,7 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 
 |**GSI NAME**|A13|YAAP|SparkOS|
 |:-:|:-:|:-:|:-:|
-|**Bluetooth**|X||Working|
+|**Bluetooth**|X|Working|Working|
 |**Fingerprint**|X|Working|Working|
 |**Gapps**|X|Working|Working|
 |**TrebleMenu**|X|Available|Available|
@@ -72,16 +72,16 @@ Update: Sep 1: from now on I will only be adding android 13 and when released 14
 
 |**GSI NAME**|ArrowOS|AOSP TD|MikuOS|YAAP(*)|EvolutionOS|PixelOS|Pixel Experience +(*)|crDroid|LineageOS TD(*)|LineageOS Light|DerpFest(*)|ProjectElixir(*)|YAAP|A13|LeOS 19.1|A12|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|Working||-|Working|Working|-|Working|Working|X|Working|Working|Working|X|-|X|
-|**Fingerprint**|Working|Working||-|Working|X|-|Working|Working|X|Working|Working|Working|X|-|X|
-|**Gapps**|Working|X||-|Working|Working|-|Working|Working|Cert Error|Working|Working|Working|X|X|X|
+|**Bluetooth**|Working|Working|-|-|Working|Working||Working|Working|X|Working|Working|Working|X|-|X|
+|**Fingerprint**|Working|Working|Working|-|Working|X|Working|Working|Working|X|Working|Working|Working|X|-|X|
+|**Gapps**|Working|X|Working|-|Working|Working|Working|Working|Working|Cert Error|Working|Working|Working|X|X|X|
 |**TrebleMenu**|Available|Available||Available|Available|Available|Available|Available|Available|Available|Available|Available|Available|Unavailable|Available|Unavailable|
-|**SELinux**|X|X||-|Enforcing|X|-|X|X|X|Enforcing|Enforcing|X|X|X|X|
-|**Speakerphone**|Working|Working||-|Working|Working|-|Working|Working|Working|Working|Working|Working|Working|-|Working|
+|**SELinux**|X|X|Enforcing|-|Enforcing|X|X|X|X|X|Enforcing|Enforcing|X|X|X|X|
+|**Speakerphone**|Working|Working|Working|-|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|-|Working|
 |**Security**|Aug 2023|Aug 2023||Aug 2023|July 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|July 2023|July 2023|Aug 2023|July 2023|Aug 2023|
-|**PureBlack Theme**|Yes|X||-|Yes|Yes|-|Yes|Yes|Yes|Yes|Yes|Yes|X|-|X|
+|**PureBlack Theme**|Yes|X|Yes|-|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|Yes|X|-|X|
 |**voLTE**|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|X|
-|**AOD**|Yes|X||-|Yes|Yes|-|Yes|X|X|Yes|Yes|Yes|-|-|-|
+|**AOD**|Yes|X|Yes|-|Yes|Yes|Yes|Yes|X|X|Yes|Yes|Yes|-|-|-|
 |**Maintainer**|Nazim|Phh|xiaoleGun|Ahnet|Ponces|MisterZtr|Ponces|Nazim|AndyYan|AndyYan|KoysX|Lynix&KrutosX|Ahnet|Google|Harvey186|Google|
 |**Android**|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|12.1|12.1|
 |**Release Day**|31st|30th|24th|24th|22nd|21st|21st|19th|15th|13th|9th|6th|6th|2nd|1st|1st|
