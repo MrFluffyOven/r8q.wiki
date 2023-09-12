@@ -31,7 +31,7 @@ Update: Aug 12: Download links not working are being repaired!
 
 Update: Sep 1: from now on I will only be adding android 13 and when released 14, I have also removed the voLTE section for sep, this is because it is not going to work and never has, so assume it won't work, GSI's from previous months with a star by their name will be tested this month
 
-Update: Sep 12: Yaap released on the 4th was just a feature update, for this reason I have not added it too this chart, I have reviewed the commits for derpfest Sep 12, patches have been added and not removed, therefore this is unlikely to change the performance of the GSI, for this reason I have not added it
+Update: Sep 12: Yaap released on the 4th was just a feature update, for this reason I have not added it too this chart, I have reviewed the commits for derpfest Sep 12, patches have been added and not removed, therefore this is unlikely to change the performance of the GSI, for this reason I have not added it, I will add it tomorrow, but I'm currently working at maintaining gsis, first of which is BlissOS, for this reason there has been a delay in updating this chart
 
 |**Telegram Links**|	
 |:-:|
