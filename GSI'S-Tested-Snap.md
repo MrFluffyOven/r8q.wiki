@@ -68,7 +68,7 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 |**Security**|Sep 2023|Sep 2023|Sep 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|
 |**BlackTheme**|||||X|Yes|Yes|
 |**AOD**|||||X|Yes|Yes|
-|**Maintainer**|Ponces|Ponces|Koysx|Ahnet|Google|Ahnet|Nazim|
+|**Maintainer**|Ponces|Ponces|KoysX|Ahnet|Google|Ahnet|Nazim|
 |**Android**|13.1|13.1|13.1|13.1|13.1|13.1|13.1|
 |**Release Day**|14th|14th|12th|4th|1st|1st|1st|
 |**Download**|[Link](https://github.com/ponces/treble_build_evo/releases/download/v2023.08.23/evolution_arm64-ab-7.9.7-unofficial-20230823.img.xz)|[Link](https://github.com/ponces/treble_build_pe/releases/download/v2023.09.14-plus/PixelExperience_Plus_arm64-ab-13.0-20230914-UNOFFICIAL.img.xz)|[Link](https://github.com/KoysX/treble_DerpFest_GSI/releases/download/2023.09.12/DerpFest-13-Community-Tango-arm64_bvN-gsi-20230912-Gapps.img.xz)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230903/YAAP-UNOFFICIAL-20230903-arm64-bgN.img.xz)|X|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230901/YAAP-UNOFFICIAL-20230901-arm64-bgN.img.xz)|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bgN-Unofficial.img.xz)|
