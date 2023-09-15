@@ -43,12 +43,11 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 |[Spark/Arrow/Ancient/crDroid](https://t.me/naz_dev)|
 |[TheAttila GSIs](https://t.me/the_gsis)|
 |[PixelExperiencePlus/EvolutionX](https://t.me/poncesgsi)|
-|[YAAP](https://t.me/ahnetgsi)|
 |[BiancaProject](https://t.me/shirayuki_plygrnd)|
 |[LeafOS](https://t.me/leaf's)|
 |[LeOS](https://t.me/LeOS_Support)|
 |[ProjectElixir](https://t.me/universalgsi)|
-|[VoltageOS](https://t.me/ahnetgsi)|
+|[VoltageOS/YAAP](https://t.me/ahnetgsi)|
 |[S20FE Modding Group](https://t.me/s20femodding/1)|
 |[Telegram](https://t.me/projectxs20fe)
 
