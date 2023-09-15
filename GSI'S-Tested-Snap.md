@@ -49,7 +49,7 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 |[ProjectElixir](https://t.me/universalgsi)|
 |[VoltageOS/YAAP](https://t.me/ahnetgsi)|
 |[S20FE Modding Group](https://t.me/s20femodding/1)|
-|[Telegram](https://t.me/projectxs20fe)
+|[Turbo UI](https://t.me/projectxs20fe)
 
 
 **Android GSIs**
