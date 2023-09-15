@@ -52,23 +52,23 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 
 **Sep 2023**
 
-|**GSI NAME**|A13|YAAP|SparkOS|
-|:-:|:-:|:-:|:-:|
-|**Bluetooth**|X|Working|Working|
-|**Fingerprint**|X|Working|Working|
-|**Gapps**|X|Working|Working|
-|**TrebleMenu**|X|Available|Available|
-|**SELinux**|X|X|X|
-|**Speakerphone**|Working|Working|Working|
-|**Security**|Aug 2023|Aug 2023|Aug 2023|
-|**BlackTheme**|X|Yes|Yes|
-|**AOD**|X|Yes|Yes|
-|**Maintainer**|Google|Ahnet|Nazim|
-|**Android**|13.1|13.1|13.1|
-|**Release Day**|1st|1st|1st|
-|**Download**|X|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230901/YAAP-UNOFFICIAL-20230901-arm64-bgN.img.xz)|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bgN-Unofficial.img.xz)|
-|**Vanilla Download**|[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230901/YAAP-UNOFFICIAL-20230901-arm64-bvN.img.xz)|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bvN-Unofficial.img.xz)|
-|**MFO Test?**|No, but Obvious|Yes|Yes|
+|**GSI NAME**|Evolution X|Pixel Experience +|Derpfest|YAAP|A13|YAAP|SparkOS|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|||||X|Working|Working|
+|**Fingerprint**|||||X|Working|Working|
+|**Gapps**|||||X|Working|Working|
+|**TrebleMenu**|||||X|Available|Available|
+|**SELinux**|||||X|X|X|
+|**Speakerphone**|||||Working|Working|Working|
+|**Security**|||||Aug 2023|Aug 2023|Aug 2023|
+|**BlackTheme**|||||X|Yes|Yes|
+|**AOD**|||||X|Yes|Yes|
+|**Maintainer**|||||Google|Ahnet|Nazim|
+|**Android**|||||13.1|13.1|13.1|
+|**Release Day**|||||1st|1st|1st|
+|**Download**|||||X|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230901/YAAP-UNOFFICIAL-20230901-arm64-bgN.img.xz)|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bgN-Unofficial.img.xz)|
+|**Vanilla Download**|||||[Link](https://ci.android.com/builds/branches/aosp-android13-gsi/grid?)|[Link](https://github.com/ahnet-69/treble_yaap/releases/download/20230901/YAAP-UNOFFICIAL-20230901-arm64-bvN.img.xz)|[Link](https://github.com/naz664/SparkOS_gsi/releases/download/v2023.09.01/SparkOS-13.7-arm64_bvN-Unofficial.img.xz)|
+|**MFO Test?**|||||No, but Obvious|Yes|Yes|
 
 
 **Aug 2023**
