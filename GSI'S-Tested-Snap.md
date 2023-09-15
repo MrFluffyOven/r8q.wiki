@@ -1,5 +1,7 @@
 **Testers are Welcome to Edit Their GSI testing Results in.**
 
+## Settings & Info
+
 If your screen is suspiciously dim, setup your phone, wait for the PHH menu to appear and turn any misc setting on and back off, then turn your brightness on full
 
 **Main Treble Settings required:**
@@ -22,6 +24,7 @@ S20 FE uses a vendor image of VNDK 30.0 which is Android 11, this means any GSI 
 
 [Telegram S20FE Modding Group](https://t.me/s20femodding/1)
 
+## Updates
 
 Update: July 26: From Aug MrFlufyOven will include both Vanilla Links and Gapps links.
 
@@ -32,6 +35,8 @@ Update: Aug 12: Download links not working are being repaired!
 Update: Sep 1: from now on I will only be adding android 13 and when released 14, I have also removed the voLTE section for sep, this is because it is not going to work and never has, so assume it won't work, GSI's from previous months with a star by their name will be tested this month
 
 Update: Sep 12: Yaap released on the 4th was just a feature update, for this reason I have not added it too this chart, I have reviewed the commits for derpfest Sep 12, patches have been added and not removed, therefore this is unlikely to change the performance of the GSI, for this reason I have not added it, I will add it tomorrow, but I'm currently working at maintaining gsis, first of which is BlissOS, for this reason there has been a delay in updating this chart
+
+## Telegram Links
 
 |**Telegram Links**|	
 |:-:|
@@ -50,7 +55,7 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 
 **Android GSIs**
 
-**Sep 2023**
+## **Sep 2023**
 
 |**GSI NAME**|Evolution X|Pixel Experience +|Derpfest|YAAP|A13|YAAP|SparkOS|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -71,7 +76,7 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 |**MFO Test?**|Yes|Yes|No|No|No, but Obvious|Yes|Yes|
 
 
-**Aug 2023**
+## **Aug 2023**
 
 |**GSI NAME**|ArrowOS|AOSP TD|MikuOS|YAAP(*)|EvolutionOS|PixelOS|Pixel Experience +(*)|crDroid|LineageOS TD(*)|LineageOS Light|DerpFest(*)|ProjectElixir(*)|YAAP|A13|LeOS 19.1|A12|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -94,7 +99,7 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 
 
 
-**July 2023**
+## **July 2023**
 
 |**GSI NAME**|RisingOS|PixelExtended|ProjectBlaze|HavocOS|LeOS 19.1|MikuUI|LeafOS|LeOS20|A14 B4|LeaOS(LOS20)|**GSI NAME**|		
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
@@ -114,7 +119,7 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 |**Download**|[Link](https://sourceforge.net/projects/thegsis/files/risingOS/risingOS-v1.2.5-Camelot-arm64_bgN-core-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/PixelExtended/28072023/PixelExtended-5.9-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/ProjectBlaze/ProjectBlaze-v2.8-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/HavocOS/Havoc-OS-v6.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://github.com/xiaoleGun/treble_build_miku/releases/download/TDA-0.18.0/MikuUI-TDA-0.18.0-arm64-ab-gapps-20230717-UNOFFICIAL.zip)|[Link](https://dl.leafos.org/beta/leaf_gsi_arm64/20230717_0353/)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|**Download**|
 
 
-**Other**
+## **Other**
 |**GSI NAME**|BiancaProject|LeaOS:AOSP|AncientOS|		
 |:-:|:-:|:-:|:-:|
 |**Bluetooth**|X|Working|Working|
@@ -141,7 +146,7 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 **Android 12 & 13 (Discontinued)**
 
 
-**Jan - June 2023**
+## **Jan - June 2023**
 |**GSI NAME**|BananaDroid|PixelOS|Xtended|Derpfest|LMODroid|VoltageOS|ProjectBlaze|FluidOS|RiceDroid|	
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|Working|-|Working|X|-|-|Working|Working|Working|
