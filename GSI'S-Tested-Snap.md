@@ -57,10 +57,10 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 |**Bluetooth**|||||X|Working|Working|
 |**Fingerprint**|||||X|Working|Working|
 |**Gapps**|||||X|Working|Working|
-|**TrebleMenu**|Availible|Availible|Availible|Availible|X|Available|Available|
+|**TrebleMenu**|Available|Available|Available|Available|X|Available|Available|
 |**SELinux**|||||X|X|X|
 |**Speakerphone**|||||Working|Working|Working|
-|**Security**|||||Aug 2023|Aug 2023|Aug 2023|
+|**Security**|Sep 2023|Sep 2023|Sep 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|
 |**BlackTheme**|||||X|Yes|Yes|
 |**AOD**|||||X|Yes|Yes|
 |**Maintainer**|Ponces|Ponces|Koysx|Ahnet|Google|Ahnet|Nazim|
