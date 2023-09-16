@@ -78,7 +78,7 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 ## **Aug 2023**
 
 |**GSI NAME**|ArrowOS|AOSP TD|MikuOS|PixelOS|Pixel Experience +(*)|crDroid|LineageOS TD(*)|LineageOS Light|DerpFest(*)|ProjectElixir(*)|A13|LeOS 19.1|A12|	
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|Working|Working|-|Working||Working|Working|X|Working|Working|X|-|X|
 |**Fingerprint**|Working|Working|Working|X|Working|Working|Working|X|Working|Working|X|-|X|
 |**Gapps**|Working|X|Working|Working|Working|Working|Working|Cert Error|Working|Working|X|X|X|
@@ -101,7 +101,7 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 ## **July 2023**
 
 |**GSI NAME**|RisingOS|PixelExtended|ProjectBlaze|HavocOS|LeOS 19.1|LeafOS|LeOS20|A14 B4|LeaOS(LOS20)|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|Working|Working|Working|Working|Working|Working|Working|X|Working|
 |**Fingerprint**|Working|Working|Working|Working|Working|X|Working|X|Working|
 |**Gapps**|Working|Working|Working|Working|X|Certification Error|Incompatible|Working|Working|
