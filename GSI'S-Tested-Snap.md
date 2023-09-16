@@ -78,7 +78,7 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 ## **Aug 2023**
 
 |**GSI NAME**|ArrowOS|AOSP TD|MikuOS|PixelOS|Pixel Experience +(*)|crDroid|LineageOS TD(*)|LineageOS Light|DerpFest(*)|ProjectElixir(*)|A13|LeOS 19.1|A12|	
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |**Bluetooth**|Working|Working|-|Working||Working|Working|X|Working|Working|X|-|X|
 |**Fingerprint**|Working|Working|Working|X|Working|Working|Working|X|Working|Working|X|-|X|
 |**Gapps**|Working|X|Working|Working|Working|Working|Working|Cert Error|Working|Working|X|X|X|
