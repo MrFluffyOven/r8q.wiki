@@ -100,22 +100,22 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 
 ## **July 2023**
 
-|**GSI NAME**|RisingOS|PixelExtended|ProjectBlaze|HavocOS|LeOS 19.1|MikuUI|LeafOS|LeOS20|A14 B4|LeaOS(LOS20)|**GSI NAME**|		
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**|Working|Working|Working|Working|Working|Working|Working|Working|X|Working|**Bluetooth**|
-|**Fingerprint**|Working|Working|Working|Working|Working|Working|X|Working|X|Working|**Fingerprint**|
-|**Gapps**|Working|Working|Working|Working|X|Working|Certification Error|Incompatible|Working|Working|**Gapps**|
-|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|Available|X|Available|**TrebleMenu**|
-|**SELinux**|X|X|Enforcing|X|X|Enforcing|X|X|X|X|**SELinux**|
-|**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|Working|**Speakerphone**|
-|**Security**|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|June 2023|July 2023|**Security**|
-|**PureBlack Theme**|Yes|Yes|Yes|Yes|X|X|X|X|X|Yes|**PureBlack Theme**|
-|**voLTE**|X|X|X|X|X|X|X|X|X|X|**voLTE**|
-|**AOD**|Yes|-|Yes|Yes|-|-|-|-|-|-|**AOD**|
-|**Maintainer**|TheAttila|TheAttila|TheAttila|TheAttila|Harvey186|xiaoleGun|Linux4|Harvey186|Google|Iceows|**Maintainer**|
-|**Android**|13.1|13.1|13.1|13.1|12.1|13.1|13.1|13.1|14|13.1|**Android**|
-|**Release Day**|29th|28th|26th|25th|23rd|17th|17th|15th|10th|6th|**Release Day**|
-|**Download**|[Link](https://sourceforge.net/projects/thegsis/files/risingOS/risingOS-v1.2.5-Camelot-arm64_bgN-core-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/PixelExtended/28072023/PixelExtended-5.9-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/ProjectBlaze/ProjectBlaze-v2.8-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/HavocOS/Havoc-OS-v6.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://github.com/xiaoleGun/treble_build_miku/releases/download/TDA-0.18.0/MikuUI-TDA-0.18.0-arm64-ab-gapps-20230717-UNOFFICIAL.zip)|[Link](https://dl.leafos.org/beta/leaf_gsi_arm64/20230717_0353/)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|**Download**|
+|**GSI NAME**|RisingOS|PixelExtended|ProjectBlaze|HavocOS|LeOS 19.1|LeafOS|LeOS20|A14 B4|LeaOS(LOS20)|		
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|**Bluetooth**|Working|Working|Working|Working|Working|Working|Working|X|Working|
+|**Fingerprint**|Working|Working|Working|Working|Working|X|Working|X|Working|
+|**Gapps**|Working|Working|Working|Working|X|Certification Error|Incompatible|Working|Working|
+|**TrebleMenu**|Available|Available|Available|Available|Available|Available|Available|X|Available|
+|**SELinux**|X|X|Enforcing|X|X|X|X|X|X|
+|**Speakerphone**|Working|Working|Working|Working|Working|Working|Working|Working|Working|
+|**Security**|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|July 2023|June 2023|July 2023|
+|**PureBlack Theme**|Yes|Yes|Yes|Yes|X|X|X|X|Yes|
+|**voLTE**|X|X|X|X|X|X|X|X|X|
+|**AOD**|Yes|-|Yes|Yes|-|-|-|-|-|
+|**Maintainer**|TheAttila|TheAttila|TheAttila|TheAttila|Harvey186|Linux4|Harvey186|Google|Iceows|
+|**Android**|13.1|13.1|13.1|13.1|12.1|13.1|13.1|14|13.1|
+|**Release Day**|29th|28th|26th|25th|23rd|17th|15th|10th|6th|
+|**Download**|[Link](https://sourceforge.net/projects/thegsis/files/risingOS/risingOS-v1.2.5-Camelot-arm64_bgN-core-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/PixelExtended/28072023/PixelExtended-5.9-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/ProjectBlaze/ProjectBlaze-v2.8-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://sourceforge.net/projects/thegsis/files/HavocOS/Havoc-OS-v6.0-arm64_bgN-UNOFFICIAL.img.xz/download)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://dl.leafos.org/beta/leaf_gsi_arm64/20230717_0353/)|[Link](https://drive.proton.me/urls/JF352AYSS4#YkXliW8T03Cp)|[Link](https://dl.google.com/developers/android/udc/images/gsi/gsi_gms_arm64-exp-UPB4.230623.005-10442412-4bb79c22.zip)|[Link](https://sourceforge.net/projects/altairfr-huawei/files/LeaOS-20.0/LeaOS-20.0-20230710-arm64_bgN.img.xz/download)|
 
 
 ## **Other**
