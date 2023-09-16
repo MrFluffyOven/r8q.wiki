@@ -58,15 +58,15 @@ Update: Sep 12: Yaap released on the 4th was just a feature update, for this rea
 
 |**GSI NAME**|Voltage|Evolution X|Pixel Experience +|Derpfest|YAAP|A13|YAAP|SparkOS|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|**Bluetooth**||||||X|Working|Working|
-|**Fingerprint**|X|||||X|Working|Working|
-|**Gapps**|Working|||||X|Working|Working|
+|**Bluetooth**|Working|Working||||X|Working|Working|
+|**Fingerprint**|X|Working||||X|Working|Working|
+|**Gapps**|Working|Working||||X|Working|Working|
 |**TrebleMenu**|Available|Available|Available|Available|Available|X|Available|Available|
-|**SELinux**|Enforcing|||||X|X|X|
-|**Speakerphone**|Working|||||Working|Working|Working|
+|**SELinux**|Enforcing|Enforcing||||X|X|X|
+|**Speakerphone**|Working|Working||||Working|Working|Working|
 |**Security**|Aug 2023|Sep 2023|Sep 2023|Sep 2023|Aug 2023|Aug 2023|Aug 2023|Aug 2023|
-|**BlackTheme**|Yes|||||X|Yes|Yes|
-|**AOD**|Yes|||||X|Yes|Yes|
+|**BlackTheme**|Yes|Yes||||X|Yes|Yes|
+|**AOD**|Yes|Yes||||X|Yes|Yes|
 |**Maintainer**|Ahnet|Ponces|Ponces|KoysX|Ahnet|Google|Ahnet|Nazim|
 |**Android**|13.1|13.1|13.1|13.1|13.1|13.1|13.1|13.1|
 |**Release Day**|15th|14th|14th|12th|4th|1st|1st|1st|
